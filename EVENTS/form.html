@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" onsubmit="formSubmit()">
+        <input type="text" placeholder="username" id="textField"><br>
+        <input type="email" placeholder="email address" id="textS"><br>
+        <button>confirm</button>
+        <button>clear</button>
+        <!-- <input type="submit" value="submit">
+        <input type="reset" value="clear"> -->
+    </form>
+    <script>
+        let formSubmit=()=>{
+            let textField=document.getElementById("textField").value;
+            if(textField.trim()===""){
+                alert("form submission was failed");
+            }
+        }
+
+    </script>
+</body>
+</html>

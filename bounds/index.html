@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+        button{
+            display: inline-block;
+            margin: 20px 650px;
+            padding: 6px 12px;
+        }
+        #bounce-area{
+            height: 400px;
+            width: 80%;
+            border: 2px solid black;
+            margin: 20px auto;
+            position: relative;
+            overflow: hidden;
+        }
+        #bounce{
+            position: absolute;
+            border-radius: 50%;
+            animation: bounce 1s infinite alternate;
+        }
+        @keyframes bounce {
+            from {transform: translateY(0px);}
+            to{transform: translateY(350px);}
+        }
+    </style>
+</head>
+<body>
+    <button onclick="bounce()"> Bounce </button>
+    <div id="bounce-area">
+    </div>
+    <script src="./bound.js"></script>
+</body>
+</html>

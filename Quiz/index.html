@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+        #start{
+            padding: 3px 6px;
+            font-size: 1rem;
+            margin: 10px;
+        }
+        #q {
+            display: none;
+            margin: 10px;
+        }
+
+        .btn {
+            display: none;
+            font-size: 1rem;
+            padding: 3px 6px;
+            margin: 3px 10px;
+        }
+        div{
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Welcome to Quiz</h1>
+        <br>
+        <button id="start" onclick="test()">Start Test</button>
+        <br>
+        <h2 id="q"></h2>
+        <br>
+        <button class="btn" id="opt1" onclick="option1()"></button>
+        <button class="btn" id="opt2" onclick="option2()"></button>
+        <button class="btn" id="opt3" onclick="option3()"></button>
+    </div>
+    <script src="./quiz.js"></script>
+</body>
+
+</html>

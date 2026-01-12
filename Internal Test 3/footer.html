@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+        #footerAbout{
+            display:flex;
+            gap:20px;
+            margin-bottom:30px;
+        }
+        #footerAbout li{
+            list-style: none;
+            padding-right:8px;
+            border-right: red solid;
+
+        }
+        #footerContent{
+            display: flex;
+            gap:20px;
+        }
+        #footerContent div h4{
+            margin-bottom: 10px;
+        }
+        #footerContent div ul li{
+            list-style: none;
+        }
+    </style>
+</head>
+<body>
+    <ul id="footerAbout"></ul>
+    <div id="footerContent"></div>
+    <script>
+        let footerData = {
+            footerAbout : [
+                "Channels",
+                "About Us",
+                "Help Center",
+                "Privacy Policy",
+                "Terms of USe",
+                "Preferences",
+                "Do not Sell or Share my Personal Information",
+            ],
+            footerContent : [ {
+                title : "Popular TV Shows",
+                items : [
+                    "Mahabharat",
+                    "Kahan ho Tum",
+                    "Jhansi ki Rani",
+                    "Kumkum Bhagya",
+                    "Kundali Bhagya",
+                    "Bhagya Lakshmi",
+                    "Meet",
+                    "Annapoorna",
+                    "Indira",
+                    "Korean Drama",
+                    "Kids TV shows"
+                ],
+            },{
+                title : "Premium Movies",
+                items : [
+                    "Bhagwat Chapter One - Raakshas",
+                    "Saail Mohabbat",
+                    "Game Changer",
+                    "Tehran",
+                    "Sankranthiki Vasthunam",
+                    "Logout",
+                    "Mrs",
+                    "Aankhon ki Gustaakhiyan",
+                    "The Kerala Story",
+                    "Artical 370",
+                    "Akshardham: Operation Vajra Shakti",
+                    "Bandaa",
+                    "RRR"
+                ]
+            },{
+                title : "Popular LIVE TV Channels",
+                items : [
+                    "Zee News",
+                    "Zee HD TV",
+                    "&TV HD",
+                    "Zee Marathi HD"
+                ]
+            },{
+                title : "Popular Web Series",
+                items : [
+                    "Ayyana Mana",
+                    "Murshid",
+                    "Gyaarah Gyaarah",
+                    "Manorathangal",
+                    "Andhar Maya",
+                    "Seruppugal Jaakirathai",
+                    "Aindham Vedham",
+                    "The Broken News",
+                    "Black Windows",
+                    "Duranga 2",
+                    "Mithya",
+                    "Taj",
+                    "Sunflower",
+                    "Tripling",
+                    "Pitchers"
+                ]
+            },{
+                title : "Bollywood Top Celebrities",
+                items : [
+                    "R Madhavan",
+                    "Vikrant massey",
+                    "Deepika PaduKone",
+                    "Salman Khan",
+                    "Manoj Bajpayee",
+                    "Pankaj Tripathi",
+                    "Vicky Kaushal",
+                    "sunny Deol",
+                    "Neil Nitin Mukesh",
+                    "Kirti Kulhai",
+                    "Amitabh Bachchan",
+                    "Kangana Ranaut",
+                    "Rashmi Desai"
+                ]
+            },{
+                title : "Games & News",
+                items : [
+                    "Blog",
+                    "Web Stories",
+                    "ILT20 2025",
+                    "Abu Dhabi Knight Riders",
+                    "Desert Vipers",
+                    "Dubai Capitals",
+                    "Gulf Giants",
+                    "Mi Emirates",
+                    "Sharjah Warriors"
+                ]
+            }
+        ]
+    }
+    let footerAbout = document.getElementById("footerAbout");
+    let footerContent=document.getElementById("footerContent");
+    // console.log("footerdata",footerData);
+    // console.log("footerAbout",footerData.footerAbout);
+    // console.log("footerContent",footerData.footerContent);
+    // footerData.footerAbout.map(res=>console.log(res));
+    // footerData.footerContent.map(res=>{
+    //     console.log(res);
+    //     console.log(res.title);
+    //     console.log(res.items);
+    //     res.items.map(item=>console.log(item));
+    // })
+    footerData.footerAbout.map(res=>footerAbout.innerHTML+=`<li>${res}</li>`);
+    footerData.footerContent.map(res=>footerContent.innerHTML+=
+        `<div>
+            <h4>${res.title}</h4>
+            <ul>${res.items.map(item=>`<li>${item}</li>`).join("")}</div>`
+    )
+    </script>
+</body>
+</html>

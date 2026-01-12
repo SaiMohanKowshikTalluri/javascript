@@ -1,0 +1,1 @@
+alert(Number(prompt("Enter a value"))+Number(prompt("Enter a value")));

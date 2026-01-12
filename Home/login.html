@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Login form</h1>
+    <span id="msg"></span>
+    <form action="">
+        <input type="text" placeholder="username" required>
+        <br>
+        <input type="text" placeholder="enter the password" required>
+        <br>
+        <button onclick="login()">Login</button>
+    </form>
+
+    <p>Don't have an account? <a href="./registration.html">Registration</a></p>
+    <script>
+        var login=()=>{
+            let inputTags=document.getElementsByTagName("input");
+        let userName=inputTags[0].value;
+        let password=inputTags[1].value;
+        let msg=document.getElementById("msg");
+        if((userName===localStorage.getItem("userName")) && (password===localStorage.getItem("password"))){
+            open("./home.html");
+        }
+        else{
+            msg.textContent="Invalid userName or password";
+            msg.style.color="red";
+        }
+        }
+    </script>
+</body>
+</html>

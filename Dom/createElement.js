@@ -1,0 +1,16 @@
+var divTag=document.createElement("div");
+var sectionTag=document.createElement("section");
+document.body.appendChild(divTag);
+document.body.appendChild(sectionTag);
+document.getElementById("root").appendChild(divTag);
+document.getElementById("root").appendChild(sectionTag);
+var imgTag=document.createElement("img");
+document.getElementById("root").appendChild(imgTag);
+imgTag.src="https://tse2.mm.bing.net/th/id/OIP.JK3LFB1fbFR-IIrLccnVoAHaD4?pid=Api&P=0&h=180";
+imgTag.alt="car";
+imgTag.style.width=`500px`;
+let anchorTag=document.createElement("a");
+document.getElementById("root").appendChild(anchorTag);
+anchorTag.textContent="ferrari";
+anchorTag.target="_blank";
+anchorTag.href="https://in.images.search.yahoo.com/search/images;_ylt=Awr1QjmiOiFp9ksQMSa9HAx.?ei=UTF-8&type=E211IN714G0&fr=mcafee&fr2=sp-qrw-corr-top&norw=1&p=ferrari#id=2&iurl=https%3A%2F%2Fpaultan.org%2Fimage%2F2023%2F06%2FFerrari-SF90-XX-Stradale-and-SF90-XX-Spider-1.jpg&action=click";

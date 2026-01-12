@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Welcome to Registration</h1>
+    <form action="">
+        <input type="text" placeholder="enter the username" required>
+        <br>
+        <input type="password" placeholder="enter the password" required>
+        <br>
+        <input type="email" placeholder="enter your email Id" required>
+        <br>
+        <button onclick="login()">Registration</button>
+    </form>
+
+    <p>If u have an account <a href="./login.html">Login</a></p>
+    <script>
+        let login=()=>{
+            let inputTags=document.getElementsByTagName("input");
+            let userName=inputTags[0].value;
+            let password=inputTags[1].value;
+            let emailId=inputTags[2].value;
+            localStorage.setItem("userName",userName);
+            localStorage.setItem("password",password);
+            localStorage.setItem("emailId",emailId);
+            if(userName==null && password==null && emailId==null)
+                alert("please Enter valid data");
+            else
+                open("./login.html");
+        }
+    </script>
+</body>
+</html>

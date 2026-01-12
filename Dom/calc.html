@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input{
+            padding:10px 0px;
+            padding-right:74px;
+            border:2px solid black;
+        }
+        table{
+            border:2px solid black;
+            border-collapse: collapse;
+        }
+        table tr, table tr td{
+            border:2px solid black;
+            border-collapse: collapse;
+        }
+        table tr td{
+            padding:20px;
+            font-size:30px;
+        }
+    </style>
+</head>
+<body>
+    <input readonly>
+    <table>
+        <tr>
+            <td onclick="emptyFeild()">C</td>
+            <td onclick="addValue(e)">*</td>
+            <td onclick="addValue(e)">/</td>
+            <td onclick="back()">CE</td>
+        </tr>
+        <tr>
+            <td onclick="addValue(event)">7</td>
+            <td onclick="addValue(event)">8</td>
+            <td onclick="addValue(event)">9</td>
+            <td onclick="addValue(event)">-</td>
+        </tr>
+        <tr>
+            <td onclick="addValue(event)">4</td>
+            <td onclick="addValue(event)">5</td>
+            <td onclick="addValue(event)">6</td>
+            <td onclick="addValue(event)">+</td>
+        </tr>
+        <tr>
+            <td onclick="addValue(event)">1</td>
+            <td onclick="addValue(event)">2</td>
+            <td onclick="addValue(event)">3</td>
+            <td  rowspan="2" onclick="calculator()">=</td>
+        </tr>
+        <tr>
+            <td onclick="addValue(event)">0</td>
+            <td onclick="addValue(event)">.</td>
+            <td onclick="addValue(event)">%</td>
+        </tr>
+    </table>
+    <script src="./calc.js"></script>
+</body>
+</html>
